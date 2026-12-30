@@ -18,9 +18,12 @@ OpenLogistics connects shippers, traders, freight forwarders, carriers, warehous
 - [Roadmap](docs/product/roadmap.md)
 - [System architecture](docs/architecture/system-architecture.md)
 - [Domain model](docs/architecture/domain-model.md)
+- [Blockchain decision](docs/architecture/blockchain.md)
 - [Security](docs/governance/security.md)
 - [Acceptance criteria](docs/governance/acceptance-criteria.md)
 - [Delivery governance](docs/governance/delivery-governance.md)
+- [Dependency graph](docs/planning/dependency-graph.md)
+- [GitHub issue index](docs/planning/issue-index.md)
 - [RFP - فارسی](docs/rfp/RFP-FA.md)
 - [RFP - English](docs/rfp/RFP-EN.md)
 
@@ -32,8 +35,12 @@ OpenLogistics connects shippers, traders, freight forwarders, carriers, warehous
 5. Keep authoritative business data off-chain; use blockchain selectively for multi-party proofs.
 6. Make every feature observable, testable, secure and documented.
 
-## Repository workflow
-Work is tracked through GitHub Issues. Every implementation issue must define scope, file-level changes, acceptance criteria, tests, dependencies and documentation updates. Changes are delivered through reviewed pull requests and automated CI.
+## Execution
+- Start with [Epic #1 — P0 discovery](https://github.com/mohammad-sherafat-41/openlogistics/issues/1).
+- Track all work in [GitHub Issues](https://github.com/mohammad-sherafat-41/openlogistics/issues).
+- Follow the [dependency graph](docs/planning/dependency-graph.md) and [issue index](docs/planning/issue-index.md).
+- Every implementation issue defines expected files, behavior, dependencies, acceptance criteria and tests.
+- Deliver changes through reviewed pull requests and automated CI.
 
 ## Current status
-Documentation and planning bootstrap. No production application implementation is implied by this repository yet.
+Documentation and planning bootstrap has been committed. The repository has not yet been populated with production application code. The issue backlog is a detailed implementation plan, not a claim that features are already implemented.
