@@ -119,3 +119,41 @@ Sources reviewed on 2026-12-31. They establish selected regulatory or infrastruc
 - Payments and settlement: **not approved**; licensed provider and legal review required.
 - Data hosting/transfers: **not approved**; country-specific assessment required.
 - Production operation: **not authorized by this document**.
+
+
+## 6. Country review ownership and evidence checklist
+
+The following assignments are role-based placeholders until named people are assigned. Every row remains open and requires review before launch.
+
+| Market | Open question / go-live blocker | Owner role | Minimum evidence to close | Review date |
+|---|---|---|---|---|
+| Iran | Sanctions applicability, bank/provider eligibility, customs/eTIR live status, data and technology transfer | Legal / Sanctions Compliance + Customs Operations | Written transaction-specific counsel opinion; provider acceptance; current counterparty and route screening; customs/guarantee-chain confirmation; data-flow approval | 2026-12-31 baseline; recheck before every pilot |
+| Iraq | ASYCUDA access, authorized broker, required documents and border-center readiness | Customs Operations / Integration | Current authority/broker process; access authorization; API/EDI specification or approved manual process; test evidence by customs center | 2026-12-31 baseline; review before pilot |
+| Bahrain | National customs, tax, privacy, PSP coverage and permits | GCC Market Lead / Local Counsel | Current customs/tax guidance, privacy assessment, licensed PSP coverage and named broker/carrier evidence | 2026-12-31 baseline; before country activation |
+| Kuwait | National customs, tax, privacy, PSP coverage and permits | GCC Market Lead / Local Counsel | Current customs/tax guidance, privacy assessment, licensed PSP coverage and named broker/carrier evidence | 2026-12-31 baseline; before country activation |
+| Oman | Port/land-border workflows, customs, tax, privacy and PSP coverage | GCC Market Lead / Local Counsel | Current customs/port guidance, privacy assessment, licensed PSP coverage and named broker/carrier evidence | 2026-12-31 baseline; before country activation |
+| Qatar | National customs, tax, privacy, PSP coverage and permits | GCC Market Lead / Local Counsel | Current customs/tax guidance, privacy assessment, licensed PSP coverage and named broker/carrier evidence | 2026-12-31 baseline; before country activation |
+| Saudi Arabia | ZATCA customs/tax requirements, PDPL transfer mechanism, PSP and licensing | GCC Market Lead / Saudi Counsel / Privacy | Current ZATCA guidance; PDPL and transfer assessment; provider license/contract; broker and carrier evidence | 2026-12-31 baseline; before country activation |
+| UAE | Emirate/free-zone selection, customs, federal/free-zone privacy regime and PSP coverage | GCC Market Lead / UAE Counsel / Privacy | Identified emirate and free zone; applicable customs and privacy rules; data transfer assessment; provider license/contract | 2026-12-31 baseline; before country activation |
+| Kazakhstan | Data localization, customs/transport permissions and actual eTIR readiness | Central Asia Market Lead / Kazakhstan Counsel | Hosting/data assessment; current customs and route permission; written eTIR/guarantee-chain confirmation | 2026-12-31 baseline; recheck eTIR status before pilot |
+| Kyrgyzstan | Route-specific eTIR use, customs/broker process, data and payment rules | Central Asia Market Lead / Local Counsel | Customs-office and guarantee-chain confirmation; carrier authorization; data and payment review | 2026-12-31 baseline; before route activation |
+| Tajikistan | Route-specific eTIR use, customs/broker process, data and payment rules | Central Asia Market Lead / Local Counsel | Customs-office and guarantee-chain confirmation; carrier authorization; data and payment review | 2026-12-31 baseline; before route activation |
+| Turkmenistan | Transit permissions, Caspian/land route rules, customs, guarantees and local service restrictions | Central Asia Market Lead / Local Counsel | Written route/permit confirmation; carrier and guarantee-chain approval; customs and data review | 2026-12-31 baseline; before route activation |
+| Uzbekistan | Route-specific eTIR use, customs/broker process, data and payment rules | Central Asia Market Lead / Local Counsel | Customs-office and guarantee-chain confirmation; carrier authorization; data and payment review | 2026-12-31 baseline; before route activation |
+
+## 7. Source evidence by market
+
+- **Iran:** [UNECE eTIR connection announcement](https://unece.org/media/transport/TIR/press/390848) and [UNECE 2024 Working Party report](https://unece.org/sites/default/files/2024-11/ECE-TRANS-WP30-334e_0.pdf); [OFAC Iran sanctions program](https://ofac.treasury.gov/sanctions-programs-and-country-information/iran-sanctions).
+- **Iraq:** [Ministry of Finance ASYCUDA project](https://www.mof.gov.iq/en/asycuda) and [Ur Portal ASYCUDA service](https://ur.gov.iq/index/show-eservice/51048/10041/cat).
+- **Bahrain, Kuwait, Oman, Qatar, Saudi Arabia and UAE:** [GCC Customs Union](https://icp.gov.ae/en/customs-union-for-gcc/) and [GCC Unified Guide](https://www.adcustoms.gov.ae/Policies-and-Regulations/GCC-Unified-Guide-for-Customs-Procedures); Saudi [SDAIA PDPL guidance](https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/PDPLCP); UAE [Personal Data Protection Law overview](https://ai.gov.ae/personal-data-protection-law/).
+- **Kazakhstan:** [Government legal text on personal-data storage](https://www.gov.kz/org/aqmola/documents/details/176880?lang=en) and [UNECE Central Asia eTIR update](https://etir.org/unece-presents-etir-progress-regional-meeting-national-trade-facilitation-committees-central-asia).
+- **Kyrgyzstan, Tajikistan, Turkmenistan and Uzbekistan:** [UNECE Central Asia eTIR update, 12 November 2026](https://etir.org/unece-presents-etir-progress-regional-meeting-national-trade-facilitation-committees-central-asia); validate country-specific customs, data and payment rules separately.
+
+## 8. Decision status
+
+- Market coverage: **discovery scope only**.
+- Legal/regulatory clearance: **not approved**.
+- Customs integration: **not approved**; country/office access evidence required.
+- Payments and settlement: **not approved**; licensed provider and legal review required.
+- Data hosting/transfers: **not approved**; country-specific assessment required.
+- Production operation: **not authorized by this document**.
