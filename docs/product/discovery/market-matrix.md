@@ -111,16 +111,6 @@ Sources reviewed on 2026-12-31. They establish selected regulatory or infrastruc
 - [UNECE — Central Asia eTIR status, 12 November 2026](https://etir.org/unece-presents-etir-progress-regional-meeting-national-trade-facilitation-committees-central-asia): reports interconnections for Kyrgyzstan, Tajikistan, Turkmenistan and Uzbekistan and a planned Kazakhstan connection for late November 2026.
 - [OFAC — Iran Sanctions Program](https://ofac.treasury.gov/sanctions-programs-and-country-information/iran-sanctions): current US sanctions framework and advisories. Applicability depends on persons, entities, goods, services, jurisdictions and transaction nexus; obtain qualified counsel.
 
-## 7. Decision status
-
-- Market coverage: **discovery scope only**.
-- Legal/regulatory clearance: **not approved**.
-- Customs integration: **not approved**; country/office access evidence required.
-- Payments and settlement: **not approved**; licensed provider and legal review required.
-- Data hosting/transfers: **not approved**; country-specific assessment required.
-- Production operation: **not authorized by this document**.
-
-
 ## 6. Country review ownership and evidence checklist
 
 The following assignments are role-based placeholders until named people are assigned. Every row remains open and requires review before launch.
