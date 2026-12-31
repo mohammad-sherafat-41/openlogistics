@@ -15,6 +15,7 @@ OpenLogistics connects shippers, traders, freight forwarders, carriers, warehous
 - [Product vision](docs/business/vision.md)
 - [Business model and workflows](docs/business/business-model.md)
 - [Functional scope](docs/product/functional-scope.md)
+- [MVP boundary and pilot plan](docs/product/mvp.md)
 - [Roadmap](docs/product/roadmap.md)
 - [System architecture](docs/architecture/system-architecture.md)
 - [Domain model](docs/architecture/domain-model.md)
