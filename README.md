@@ -21,6 +21,8 @@ OpenLogistics connects shippers, traders, freight forwarders, carriers, warehous
 - [Blockchain decision](docs/architecture/blockchain.md)
 - [Security](docs/governance/security.md)
 - [Acceptance criteria](docs/governance/acceptance-criteria.md)
+- [Initial market and regulatory capability matrix](docs/product/discovery/market-matrix.md)
+- [Initial market compliance register](docs/governance/compliance-register.md)
 - [Delivery governance](docs/governance/delivery-governance.md)
 - [Dependency graph](docs/planning/dependency-graph.md)
 - [GitHub issue index](docs/planning/issue-index.md)
