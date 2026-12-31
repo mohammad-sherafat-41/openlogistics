@@ -111,7 +111,7 @@ Sources reviewed on 2026-12-31. They establish selected regulatory or infrastruc
 - [UNECE — Central Asia eTIR status, 12 November 2026](https://etir.org/unece-presents-etir-progress-regional-meeting-national-trade-facilitation-committees-central-asia): reports interconnections for Kyrgyzstan, Tajikistan, Turkmenistan and Uzbekistan and a planned Kazakhstan connection for late November 2026.
 - [OFAC — Iran Sanctions Program](https://ofac.treasury.gov/sanctions-programs-and-country-information/iran-sanctions): current US sanctions framework and advisories. Applicability depends on persons, entities, goods, services, jurisdictions and transaction nexus; obtain qualified counsel.
 
-## 6. Country review ownership and evidence checklist
+## 7. Country review ownership and evidence checklist
 
 The following assignments are role-based placeholders until named people are assigned. Every row remains open and requires review before launch.
 
@@ -131,7 +131,7 @@ The following assignments are role-based placeholders until named people are ass
 | Turkmenistan | Transit permissions, Caspian/land route rules, customs, guarantees and local service restrictions | Central Asia Market Lead / Local Counsel | Written route/permit confirmation; carrier and guarantee-chain approval; customs and data review | 2026-12-31 baseline; before route activation |
 | Uzbekistan | Route-specific eTIR use, customs/broker process, data and payment rules | Central Asia Market Lead / Local Counsel | Customs-office and guarantee-chain confirmation; carrier authorization; data and payment review | 2026-12-31 baseline; before route activation |
 
-## 7. Source evidence by market
+## 8. Source evidence by market
 
 - **Iran:** [UNECE eTIR connection announcement](https://unece.org/media/transport/TIR/press/390848) and [UNECE 2024 Working Party report](https://unece.org/sites/default/files/2024-11/ECE-TRANS-WP30-334e_0.pdf); [OFAC Iran sanctions program](https://ofac.treasury.gov/sanctions-programs-and-country-information/iran-sanctions).
 - **Iraq:** [Ministry of Finance ASYCUDA project](https://www.mof.gov.iq/en/asycuda) and [Ur Portal ASYCUDA service](https://ur.gov.iq/index/show-eservice/51048/10041/cat).
@@ -139,7 +139,7 @@ The following assignments are role-based placeholders until named people are ass
 - **Kazakhstan:** [Government legal text on personal-data storage](https://www.gov.kz/org/aqmola/documents/details/176880?lang=en) and [UNECE Central Asia eTIR update](https://etir.org/unece-presents-etir-progress-regional-meeting-national-trade-facilitation-committees-central-asia).
 - **Kyrgyzstan, Tajikistan, Turkmenistan and Uzbekistan:** [UNECE Central Asia eTIR update, 12 November 2026](https://etir.org/unece-presents-etir-progress-regional-meeting-national-trade-facilitation-committees-central-asia); validate country-specific customs, data and payment rules separately.
 
-## 8. Decision status
+## 9. Decision status
 
 - Market coverage: **discovery scope only**.
 - Legal/regulatory clearance: **not approved**.
